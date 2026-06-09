@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Array demo</title>
+</head>
+<script>
+    function arraydemo()
+    {
+        var names = ["Akshar", "Sohan", "Rohit", "Virat"];
+        console.log(names[2]);
+        console.log(names.length);
+
+        for(var i=0;i<names.length;i++)
+        {
+            console.log(names[i]);
+        }
+
+        names.push("Nitin");
+        console.log('After adding nitin');
+        console.log(names);
+
+        var food = [];
+        food[0] = "Pizza";
+        food[1] = "Burger";
+        console.log(food);
+
+        const color = new Array("Red", "Green", "Blue");
+        console.log("Color : "+ color[0]);
+
+        for(var i=0;i<color.length;i++)
+        {
+            console.log(color[i]);
+        }
+    }
+
+</script>
+<body>
+        <button id="btnshow" onclick="arraydemo()"> display array </button>
+</body>
+</html>

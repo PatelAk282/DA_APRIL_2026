@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Day Finder</title>
+</head>
+<body>
+
+<h2>Find the Day of the Week</h2>
+    <label>Enter Day Number (1-7): </label>
+    <input type="text" id="btnshowday">
+
+    <button onclick="showday()">Show Day</button>
+
+    <script>
+        function showday() {
+
+            var day = document.getElementById("btnshowday").value;
+            var result = "";
+
+            if(day == 1) {
+                alert("Today is Monday");
+            }
+            else if(day == 2) {
+                alert("Today is Tuesday");
+            }
+            else if(day == 3) {
+                alert("Today is Wednesday");
+            }
+            else if(day == 4) {
+                alert("Today is Thursday");
+            }
+            else if(day == 5) {
+                alert("Today is Friday");
+            }
+            else if(day == 6) {
+                alert("Today is Saturday haha");
+            }
+            else if(day == 7) {
+                alert("Today is Sunday haha");
+            }
+            else {
+                alert("Please enter a number from 1 to 7");
+            }
+
+         
+        }
+    </script>
+
+</body>
+</html>

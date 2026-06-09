@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Table of 3</title>
+
+    <script>
+    function showtable() {
+    var tableno = +document.getElementById("txttableno").value;
+    for (var cnt = 1; cnt <= 10; cnt++) 
+    {
+        console.log(tableno + " x " + cnt + " = " + (tableno * cnt));
+    }
+    }
+
+    
+    
+</script>
+
+</head>
+
+<body>
+    <label>Enter Table Number: </label>
+    <input type="text" id="txttableno">
+    <br><br>                
+
+<button onclick="showtable() ">enter number</button>
+</body>
+
+</html>

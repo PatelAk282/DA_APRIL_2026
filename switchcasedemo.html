@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>switch case demo</title>
+    <script> 
+        function getdayname()
+        {
+            console.log("getdayname called")
+            var dayno =+document.getElementById("txtdaynumber").value;
+            console.log(typeof (dayno));
+            var dayname ;
+
+            switch(dayno) {
+                case 1:
+                    dayname = "Monday";
+                    break;
+                case 2:
+                    dayname = "Tuesday";
+                    break;
+                case 3:
+                    dayname = "Wednesday";
+                    break;
+                case 4:
+                    dayname = "Thursday";
+                    break;
+                case 5:
+                    dayname = "Friday";
+                    break;
+                case 6:
+                    dayname = "Saturday";
+                    break;
+                case 7:
+                    dayname = "Sunday";
+                    break;
+                default:
+                    dayname = "Invalid day number";
+            }
+
+            console.log("The day is: " + dayname);
+            document.getElementById("result").innerText = "The day is: " + dayname;
+        }
+    </script>
+</head>
+<body>
+    <label>Enter Day Number (1-7): </label>
+    <input type="text" id="txtdaynumber">
+    <br><br>
+
+    <button onclick="getdayname()">Get Day Name</button>
+    <p id="result"></p>
+</body>
+</html>

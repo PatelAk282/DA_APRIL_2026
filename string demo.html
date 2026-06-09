@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>=String demo</title>
+</head>
+<script>
+    function stringdemo()
+    {
+        var str1 = "Hello World";
+        console.log(str1);
+        console.log(str1.length);
+        console.log("char at index 6 : " + str1.charAt(6));
+
+        //Slice method
+        let substr = str1.slice(-6,-1);
+        console.log("Slice : " + substr);
+        console.log("uppercase : " + str1.toUpperCase());
+
+    }
+</script>
+<body>
+    <button id="btnshow" onclick="stringdemo()"> display string </button>
+</body>
+</html>

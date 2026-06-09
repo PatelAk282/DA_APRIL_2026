@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Loops demo</title>
+    <script>
+        function loopDemo() {
+          console.log("Loop demo code");
+          var cnt=1;
+          while (cnt <= 10) {
+            console.log(cnt);
+            cnt=cnt+1;
+            
+          }
+        }
+        function dowhileloopdemo()
+        {
+            console.log("do while loop demo code");
+            var cnt=1;
+            do {
+                console.log(cnt);
+                cnt+=1;
+            } while (cnt <= 10);
+        }
+    </script>
+</head>
+<body>
+    <button onclick="loopDemo()">Run Loop Demo</button>
+    <button onclick="dowhileloopdemo()">Run Do-While Loop Demo</button>
+</body>
+</html>
